@@ -1,3 +1,9 @@
+/*
+ * Author: Christian Montoya
+ * Date: 11/28
+ * Section: 131
+ * Compile instructions: gcc -o mandelmovie mandelmovie.c -lm
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>

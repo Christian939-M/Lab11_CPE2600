@@ -1,4 +1,10 @@
-/// 
+/*
+ * Author: Christian Montoya
+ * Date: 11/28
+ * Section: 131
+ */
+
+
 //  jpegrw.c
 //  Based on example code found here:
 //  https://www.tspi.at/2020/03/20/libjpegexample.html
